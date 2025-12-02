@@ -1,0 +1,12 @@
+{
+  "name": "is-jolly",
+  "version": "1.0.0",
+  "description": "Determine whether a date is jolly.",
+  "type": "module",
+  "types": "./index.d.ts",
+  "main": "./index.js",
+  "keywords": ["christmas", "jolly", "festive"],
+  "author": "Basil",
+  "license": "ISC",
+  "packageManager": "pnpm@10.12.1"
+}
